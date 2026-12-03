@@ -72,7 +72,7 @@ module MigrationSignature
     end
 
     def source_signature
-      Digest::MD5.hexdigest(Parser::CurrentRuby.parse(lines.join).inspect)
+      Digest::MD5.hexdigest(SourceParser.parse(lines.join).inspect)
     end
 
     def signature?
