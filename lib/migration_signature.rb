@@ -1,7 +1,7 @@
 # frozen_string_literal: true
 
-require 'parser/current'
 require 'digest/md5'
+require_relative './migration_signature/source_parser'
 require_relative './migration_signature/config'
 require_relative './migration_signature/migration_file'
 require_relative './migration_signature/railtie' if defined?(Rails)
